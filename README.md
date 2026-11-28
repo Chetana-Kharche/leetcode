@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Chetana-Kharche/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Chetana-Kharche/leetcode/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Chetana-Kharche/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Chetana-Kharche/leetcode/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/Chetana-Kharche/leetcode/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/Chetana-Kharche/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Recursion
 |  |
 | ------- |
