@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Chetana-Kharche/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Chetana-Kharche/leetcode/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Chetana-Kharche/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Chetana-Kharche/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Chetana-Kharche/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Chetana-Kharche/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Chetana-Kharche/leetcode/tree/master/0018-4sum) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Chetana-Kharche/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -231,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Chetana-Kharche/leetcode/tree/master/0036-valid-sudoku) |
+## Greedy
+|  |
+| ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Chetana-Kharche/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->
