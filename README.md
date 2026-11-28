@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Chetana-Kharche/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Chetana-Kharche/leetcode/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/Chetana-Kharche/leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/Chetana-Kharche/leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/Chetana-Kharche/leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Chetana-Kharche/leetcode/tree/master/0234-palindrome-linked-list) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Chetana-Kharche/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Chetana-Kharche/leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/Chetana-Kharche/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Chetana-Kharche/leetcode/tree/master/0071-simplify-path) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Chetana-Kharche/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Chetana-Kharche/leetcode/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/Chetana-Kharche/leetcode/tree/master/0796-rotate-string) |
