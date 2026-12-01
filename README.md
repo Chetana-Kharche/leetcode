@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Chetana-Kharche/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chetana-Kharche/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Chetana-Kharche/leetcode/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/Chetana-Kharche/leetcode/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/Chetana-Kharche/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Recursion
 |  |
@@ -237,4 +239,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Chetana-Kharche/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Chetana-Kharche/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
